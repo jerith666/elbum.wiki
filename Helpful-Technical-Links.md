@@ -18,3 +18,8 @@ These links provide(d) helpful background for implementing various features of E
 1. http://package.elm-lang.org/packages/Bogdanp/elm-combine/3.1.1
 1. http://package.elm-lang.org/packages/pzingg/elm-navigation-extra/latest
 1. http://package.elm-lang.org/packages/rgrempel/elm-route-url/latest
+
+### Slow loading of images: use `onLoad`:
+1. http://stackoverflow.com/questions/35699588/making-a-picture-slider-in-elm-model-updates-triggered-by-loaded-element
+1. https://github.com/rofrol/elm-image-slider/blob/master/src/Main.elm
+1. http://stackoverflow.com/questions/12354865/image-onload-event-and-browser-cache
