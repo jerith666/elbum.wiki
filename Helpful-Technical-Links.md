@@ -1,5 +1,15 @@
 These links provide(d) helpful background for implementing various features of Elbum.
 
+## Still relevant
+### Show loading progress for images
+1. http://package.elm-lang.org/packages/elm-lang/http/1.0.0/Http-Progress
+1. https://gist.github.com/pablohirafuji/fa373d07c42016756d5bca28962008c4
+
+### Package for nix
+1. via github references: https://github.com/gdotdesign/elm-github-install
+1. https://github.com/NixOS/nixos-homepage/pull/160
+
+## Mostly done
 ### Fade in images
 1. https://groups.google.com/forum/#!topic/elm-discuss/YEjrSJ0x0xo
 1. http://jsbin.com/hipeba/edit?html,css,js,output
@@ -7,10 +17,6 @@ These links provide(d) helpful background for implementing various features of E
 1. https://github.com/rtfeldman/elm-css/issues/234
 1. https://css-tricks.com/ease-out-in-ease-in-out/
 1. https://stackoverflow.com/questions/12894171/how-to-set-css-transition-to-a-new-element-or-do-the-same-with-javascript
-
-### Show loading progress for images
-1. http://package.elm-lang.org/packages/elm-lang/http/1.0.0/Http-Progress
-1. https://gist.github.com/pablohirafuji/fa373d07c42016756d5bca28962008c4
 
 ### Routing / navigation
 1. http://package.elm-lang.org/packages/elm-lang/navigation/2.1.0/Navigation
@@ -24,6 +30,3 @@ These links provide(d) helpful background for implementing various features of E
 1. https://github.com/rofrol/elm-image-slider/blob/master/src/Main.elm
 1. http://stackoverflow.com/questions/12354865/image-onload-event-and-browser-cache
 
-### Package for nix
-1. via github references: https://github.com/gdotdesign/elm-github-install
-1. https://github.com/NixOS/nixos-homepage/pull/160
