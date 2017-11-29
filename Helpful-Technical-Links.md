@@ -1,0 +1,20 @@
+These links provide(d) helpful background for implementing various features of Elbum.
+
+### Fade in images
+1. https://groups.google.com/forum/#!topic/elm-discuss/YEjrSJ0x0xo
+1. http://jsbin.com/hipeba/edit?html,css,js,output
+1. https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions
+1. https://github.com/rtfeldman/elm-css/issues/234
+1. https://css-tricks.com/ease-out-in-ease-in-out/
+1. https://stackoverflow.com/questions/12894171/how-to-set-css-transition-to-a-new-element-or-do-the-same-with-javascript
+
+### Show loading progress for images
+1. http://package.elm-lang.org/packages/elm-lang/http/1.0.0/Http-Progress
+1. https://gist.github.com/pablohirafuji/fa373d07c42016756d5bca28962008c4
+
+### Routing / navigation
+1. http://package.elm-lang.org/packages/elm-lang/navigation/2.1.0/Navigation
+1. https://github.com/evancz/url-parser/issues/40
+1. http://package.elm-lang.org/packages/Bogdanp/elm-combine/3.1.1
+1. http://package.elm-lang.org/packages/pzingg/elm-navigation-extra/latest
+1. http://package.elm-lang.org/packages/rgrempel/elm-route-url/latest
