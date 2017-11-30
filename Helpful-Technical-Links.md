@@ -23,6 +23,7 @@ These links provide(d) helpful background for implementing various features of E
 1. https://github.com/rtfeldman/elm-css/issues/234
 1. https://css-tricks.com/ease-out-in-ease-in-out/
 1. https://stackoverflow.com/questions/12894171/how-to-set-css-transition-to-a-new-element-or-do-the-same-with-javascript
+1. http://stackoverflow.com/questions/1700864/making-images-fade-in-on-image-load-using-jquery
 
 ### Routing / navigation
 1. http://package.elm-lang.org/packages/elm-lang/navigation/2.1.0/Navigation
