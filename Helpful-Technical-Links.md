@@ -45,3 +45,19 @@ These links provide(d) helpful background for implementing various features of E
 1. https://groups.google.com/forum/?fromgroups#!topic/elm-discuss/inp9r11incM
 1. https://github.com/agrafix/elm-bridge/blob/master/test/EndToEnd.hs
 1. https://hackage.haskell.org/package/aeson-1.0.0.0/docs/Data-Aeson.html
+
+### HTML
+#### Picture element
+1. https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture
+1. https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element
+1. http://www.html5rocks.com/en/tutorials/responsive/picture-element/
+1. https://dev.opera.com/articles/native-responsive-images/
+
+#### Full-screen images, CSS, etc.
+1. http://stackoverflow.com/questions/24650218/image-in-full-screen-with-img-tag
+1. https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing
+1. https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes
+1. https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox
+1. https://kartikprabhu.com/articles/equal-height-images-flexbox
+1. http://thenewcode.com/986/Web-Developer-Reading-List-Galleries
+1. https://github.com/lukewestby/elm-css-autoprefix
