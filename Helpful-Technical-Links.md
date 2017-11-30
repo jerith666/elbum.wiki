@@ -1,6 +1,12 @@
 These links provide(d) helpful background for implementing various features of Elbum.
 
 ## Still relevant
+### Avoid springy scrolling on iOS
+1. http://stackoverflow.com/questions/7768269/ipad-safari-disable-scrolling-and-bounce-effect
+1. preventDefault on a per event basis: https://github.com/elm-lang/html/issues/66
+1. Event onWithOptions doesn't allow selective behaviour on events: https://github.com/elm-lang/virtual-dom/issues/18
+1. http://stackoverflow.com/questions/38907659/using-preventdefault-in-elm
+
 ### Show loading progress for images
 1. http://package.elm-lang.org/packages/elm-lang/http/1.0.0/Http-Progress
 1. https://gist.github.com/pablohirafuji/fa373d07c42016756d5bca28962008c4
