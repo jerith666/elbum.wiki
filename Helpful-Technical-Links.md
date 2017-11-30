@@ -61,3 +61,13 @@ These links provide(d) helpful background for implementing various features of E
 1. https://kartikprabhu.com/articles/equal-height-images-flexbox
 1. http://thenewcode.com/986/Web-Developer-Reading-List-Galleries
 1. https://github.com/lukewestby/elm-css-autoprefix
+
+### Haskell
+#### Haskell file APIs
+1. https://hackage.haskell.org/package/directory-1.2.7.0/docs/System-Directory.html
+1. https://hackage.haskell.org/package/base-4.9.0.0/docs/System-IO.html
+1. https://wiki.haskell.org/Tutorials/Programming_Haskell/String_IO
+#### Haskell image APIs
+1. https://github.com/Twinside/Juicy.Pixels
+1. https://www.reddit.com/r/haskellquestions/comments/2p0tk0/juicy_pixels_simple_example_code/
+1. http://hackage.haskell.org/package/friday-juicypixels
