@@ -30,3 +30,11 @@ These links provide(d) helpful background for implementing various features of E
 1. https://github.com/rofrol/elm-image-slider/blob/master/src/Main.elm
 1. http://stackoverflow.com/questions/12354865/image-onload-event-and-browser-cache
 
+### Elm
+#### Libs
+1. http://package.elm-lang.org/packages/knledg/touch-events/2.1.1/TouchEvents
+1. https://github.com/krisajenkins/remotedata/
+#### Ahead-of-time generation of server-side JSON data to drive client app 
+1. https://groups.google.com/forum/?fromgroups#!topic/elm-discuss/inp9r11incM
+1. https://github.com/agrafix/elm-bridge/blob/master/test/EndToEnd.hs
+1. https://hackage.haskell.org/package/aeson-1.0.0.0/docs/Data-Aeson.html
