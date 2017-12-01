@@ -1,4 +1,4 @@
-# Elbum is a web photo album generator.
+# Elbum is a web photo album generator
 
 ## Desired Features
 
