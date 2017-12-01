@@ -8,7 +8,6 @@
 
 ## Known Issues
 
-1. Swipes need to lock down vertical scrolling
 1. Tapping goes backwards instead of forwards ... or something, weird tapping behaviour, only in iOS / Safari
 
 ## [[Helpful Technical Links]]
