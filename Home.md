@@ -9,5 +9,6 @@
 ## Known Issues
 
 1. Tapping goes backwards instead of forwards ... or something, weird tapping behaviour, only in iOS / Safari
+1. full-page images temporarily distorted when navigating between dif't aspect ratios
 
 ## [[Helpful Technical Links]]
