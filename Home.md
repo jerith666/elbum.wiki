@@ -8,6 +8,7 @@
 
 ## Known Issues
 
+1. full-page image "bounces" / springy-scrolls when swiped on iOS; see [[Helpful Technical Links#avoid-springy-scrolling-on-ios]]
 1. Tapping goes backwards instead of forwards ... or something, weird tapping behaviour, only in iOS / Safari
 1. full-page images temporarily distorted when navigating between dif't aspect ratios
 
