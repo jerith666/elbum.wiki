@@ -13,6 +13,6 @@
 
 ## Known Issues
 
-1. Full-page image poor UX w/ slow connection: images temporarily distorted when navigating between dif't aspect ratios, etc.
+(none?)
 
 ## [[Helpful Technical Links]]
