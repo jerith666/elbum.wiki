@@ -1,12 +1,6 @@
 These links provide(d) helpful background for implementing various features of Elbum.
 
 ## Still relevant
-### Avoid springy scrolling on iOS
-1. http://stackoverflow.com/questions/7768269/ipad-safari-disable-scrolling-and-bounce-effect
-1. preventDefault on a per event basis: https://github.com/elm-lang/html/issues/66
-1. Event onWithOptions doesn't allow selective behaviour on events: https://github.com/elm-lang/virtual-dom/issues/18
-1. http://stackoverflow.com/questions/38907659/using-preventdefault-in-elm
-
 ### Show loading progress for images
 1. http://package.elm-lang.org/packages/elm-lang/http/1.0.0/Http-Progress
 1. https://gist.github.com/pablohirafuji/fa373d07c42016756d5bca28962008c4
@@ -16,6 +10,12 @@ These links provide(d) helpful background for implementing various features of E
 1. https://github.com/NixOS/nixos-homepage/pull/160
 
 ## Mostly done
+### Avoid springy scrolling on iOS
+1. http://stackoverflow.com/questions/7768269/ipad-safari-disable-scrolling-and-bounce-effect
+1. preventDefault on a per event basis: https://github.com/elm-lang/html/issues/66
+1. Event onWithOptions doesn't allow selective behaviour on events: https://github.com/elm-lang/virtual-dom/issues/18
+1. http://stackoverflow.com/questions/38907659/using-preventdefault-in-elm
+
 ### Fade in images
 1. https://groups.google.com/forum/#!topic/elm-discuss/YEjrSJ0x0xo
 1. http://jsbin.com/hipeba/edit?html,css,js,output
@@ -45,6 +45,8 @@ These links provide(d) helpful background for implementing various features of E
 1. https://groups.google.com/forum/?fromgroups#!topic/elm-discuss/inp9r11incM
 1. https://github.com/agrafix/elm-bridge/blob/master/test/EndToEnd.hs
 1. https://hackage.haskell.org/package/aeson-1.0.0.0/docs/Data-Aeson.html
+#### Alternative layout approach
+1. http://package.elm-lang.org/packages/mdgriffith/style-elements/
 
 ### HTML
 #### Picture element
