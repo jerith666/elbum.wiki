@@ -4,6 +4,11 @@ These links provide(d) helpful background for implementing various features of E
 ### Show loading progress for images
 1. http://package.elm-lang.org/packages/elm-lang/http/1.0.0/Http-Progress
 1. https://gist.github.com/pablohirafuji/fa373d07c42016756d5bca28962008c4
+1. https://stackoverflow.com/questions/14218607/javascript-loading-progress-of-an-image/22593907#22593907
+1. https://stackoverflow.com/questions/36595683/track-progress-of-loading-image-in-javascript
+1. https://stackoverflow.com/questions/3849428/is-there-a-way-to-tell-how-much-of-an-image-is-already-loaded
+1. https://stackoverflow.com/questions/19063399/loading-images-with-xhr-request
+1. https://stackoverflow.com/questions/14218607/javascript-loading-progress-of-an-image/42196770#42196770
 
 ### Package for nix
 1. via github references: https://github.com/gdotdesign/elm-github-install
