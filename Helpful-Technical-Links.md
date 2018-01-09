@@ -13,6 +13,7 @@ These links provide(d) helpful background for implementing various features of E
 ### Package for nix
 1. via github references: https://github.com/gdotdesign/elm-github-install
 1. https://github.com/NixOS/nixos-homepage/pull/160
+1. https://github.com/domenkozar/elm2nix
 
 ## Mostly done
 ### Avoid springy scrolling on iOS
