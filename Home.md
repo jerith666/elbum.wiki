@@ -13,6 +13,6 @@
 
 ## Known Issues
 
-(none?)
+1. pinch-zoom misinterpreted as drag (in full image view)
 
 ## [[Helpful Technical Links]]
