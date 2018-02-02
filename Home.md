@@ -14,5 +14,7 @@
 ## Known Issues
 
 1. pinch-zoom misinterpreted as drag (in full image view)
+1. momentum scrolling doesn't work on iOS
+1. full image title & nav sometimes disappear: only after scrolling on thumbnail view?
 
 ## [[Helpful Technical Links]]
