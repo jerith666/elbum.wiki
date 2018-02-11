@@ -1,6 +1,11 @@
 These links provide(d) helpful background for implementing various features of Elbum.
 
 ## Still relevant
+### Save/restore scrolling
+1. http://package.elm-lang.org/packages/elm-lang/dom/1.1.1/Dom-Scroll#y
+1. https://discourse.elm-lang.org/t/saving-and-restoring-scroll-position/661
+1. https://github.com/fossar/elm-scroll-events/blob/master/src/Html/Events/Scroll.elm
+
 ### Show loading progress for images
 1. http://package.elm-lang.org/packages/elm-lang/http/1.0.0/Http-Progress
 1. https://gist.github.com/pablohirafuji/fa373d07c42016756d5bca28962008c4
