@@ -11,6 +11,8 @@
    1. thumbs out to album list
    1. full image out to thumbs
 1. link out to external home page
+1. black background while loading
+1. abandon white placeholder borders and `...`s for thumbnails
 
 ## Known Issues
 
