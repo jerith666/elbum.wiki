@@ -20,9 +20,6 @@ This page briefly documents ongoing development.
 
 ## Known Issues
 
-1. sometimes aspect ratio mis-detected -- maybe when 'orientation' EXIF is present, but something more too?
-   1. bad: [1](http://beta.mchenryfamily.org/pics/2017/2017/#October%2027-30%3A%20Pumpkin%20Parade%20%26%20More%20Halloween%20Prep/DSC_2387_Shu), [2](http://beta.mchenryfamily.org/pics/2017/2017/#October%2027-30%3A%20Pumpkin%20Parade%20%26%20More%20Halloween%20Prep/Z20171027_182901)
-   1. good: [1](http://beta.mchenryfamily.org/pics/2017/2017/#May%2028%3A%20Margaret's%20Fifth%20Birthday/DSC_6786_E)
 1. pinch-zoom misinterpreted as drag (in full image view)
 1. momentum scrolling doesn't work on iOS
 1. full image title & nav sometimes disappear: only after scrolling on thumbnail view?
