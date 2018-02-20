@@ -8,7 +8,6 @@ This page briefly documents ongoing development.
 
 ## Desired Features
 
-1. Download full-resolution images
 1. Show EXIF info
 1. Support descriptions for albums and/or images
 1. Show progress for loading images; see [[Helpful Technical Links#show-loading-progress-for-images]]
