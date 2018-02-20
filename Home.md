@@ -1,5 +1,11 @@
 # Elbum is a web photo album generator
 
+## Usage
+
+See the [README](https://github.com/jerith666/elbum/blob/dev/README.md) for usage instructions.
+
+This page briefly documents ongoing development.
+
 ## Desired Features
 
 1. Download full-resolution images
