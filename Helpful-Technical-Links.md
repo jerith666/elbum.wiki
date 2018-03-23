@@ -1,6 +1,10 @@
 These links provide(d) helpful background for implementing various features of Elbum.
 
 ## Still relevant
+### Set page title
+1. https://stackoverflow.com/questions/33612524/set-the-page-title-in-elm
+1. https://stackoverflow.com/questions/43621232/why-doesnt-elm-provider-html-document-head-tags
+
 ### Save/restore scrolling
 1. http://package.elm-lang.org/packages/elm-lang/dom/1.1.1/Dom-Scroll#y
 1. https://discourse.elm-lang.org/t/saving-and-restoring-scroll-position/661
