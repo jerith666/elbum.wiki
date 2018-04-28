@@ -17,6 +17,7 @@ This page briefly documents ongoing development.
    1. ~full image out to thumbs~
 1. abandon white placeholder borders and `...`s for thumbnails
 1. dynamic page title
+1. show breadcrumbs on full image page
 
 ## Known Issues
 
