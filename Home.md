@@ -22,7 +22,6 @@ This page briefly documents ongoing development.
 ## Known Issues
 
 1. pinch-zoom misinterpreted as drag (in full image view)
-1. momentum scrolling doesn't work on iOS
 1. thumbnail page does not scroll all the way to the bottom on iOS
 
 ## [[Helpful Technical Links]]
