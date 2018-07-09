@@ -9,6 +9,7 @@ These links provide(d) helpful background for implementing various features of E
 1. http://package.elm-lang.org/packages/elm-lang/dom/1.1.1/Dom-Scroll#y
 1. https://discourse.elm-lang.org/t/saving-and-restoring-scroll-position/661
 1. https://github.com/fossar/elm-scroll-events/blob/master/src/Html/Events/Scroll.elm
+1. https://stackoverflow.com/questions/2950382/onscroll-for-div
 
 ### Show loading progress for images
 1. http://package.elm-lang.org/packages/elm-lang/http/1.0.0/Http-Progress
