@@ -12,12 +12,12 @@ This page briefly documents ongoing development.
 1. Support descriptions for albums and/or images
 1. Show progress for loading images; see [[Helpful Technical Links#show-loading-progress-for-images]]
 1. Save/restore scroll position when navigating in and out
-   1. subalbum list out to parent album list
-   1. thumbs out to album list
-   1. ~full image out to thumbs~
+   1. ~via onclicks~
+   1. via back button
+     1. subalbum list out to parent album list
+     1. thumbs out to album list
+     1. full image out to thumbs
 1. abandon white placeholder borders and `...`s for thumbnails
-1. dynamic page title
-1. show breadcrumbs on full image page
 
 ## Known Issues
 
