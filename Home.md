@@ -14,9 +14,9 @@ This page briefly documents ongoing development.
 1. Save/restore scroll position when navigating in and out
    1. ~via onclicks~
    1. via back button
-     1. subalbum list out to parent album list
-     1. thumbs out to album list
-     1. full image out to thumbs
+      1. subalbum list out to parent album list
+      1. thumbs out to album list
+      1. full image out to thumbs
 1. abandon white placeholder borders and `...`s for thumbnails
 
 ## Known Issues
