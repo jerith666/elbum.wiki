@@ -18,6 +18,11 @@ This page briefly documents ongoing development.
       1. thumbs out to album list
       1. full image out to thumbs
 1. abandon white placeholder borders and `...`s for thumbnails
+1. improve performance of thumbnail page
+   1. start loading thumbnails that're in view, not necessarily those at the top
+   1. only load some thumbnails if very many
+   1. some smarter caching somehow
+   1. keep thumbnails rendered in background when full image is shown, so it's instant
 
 ## Known Issues
 
