@@ -21,6 +21,7 @@ This page briefly documents ongoing development.
 
 ## Known Issues
 
+1. safari breaks scroll-url-updates: https://bugs.webkit.org/show_bug.cgi?id=156115
 1. pinch-zoom misinterpreted as drag (in full image view)
 1. thumbnail page does not scroll all the way to the bottom on iOS
 
