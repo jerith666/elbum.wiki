@@ -8,7 +8,6 @@ This page briefly documents ongoing development.
 
 ## Desired Features
 
-1. Show album size / picture count; "progress" indicator on full image page
 1. Show EXIF info
 1. Support descriptions for albums and/or images
 1. Show progress for loading images; see [[Helpful Technical Links#show-loading-progress-for-images]]
