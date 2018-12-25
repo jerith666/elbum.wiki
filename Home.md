@@ -17,6 +17,7 @@ This page briefly documents ongoing development.
    1. some smarter caching somehow
    1. keep thumbnails rendered in background when full image is shown, so it's instant
       1. or just keep a note that we've loaded them all, and skip animation?
+1. Slideshow mode
 
 ## Known Issues
 
