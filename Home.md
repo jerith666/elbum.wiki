@@ -28,3 +28,6 @@ This page briefly documents ongoing development.
    5. https://stackoverflow.com/questions/18337833/haskell-how-to-get-rid-of-the-memory-leak
    6. https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/strict.html
    7. https://github.com/jaspervdj/profiteur
+2. Elm animation
+   1. https://gitlab.com/avlive/page-transitions-travelapp-elm/-/blob/main/src/Animator/FLIP.elm
+   2. https://avlive.gitlab.io/page-transitions-travelapp-elm/
