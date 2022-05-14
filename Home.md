@@ -19,3 +19,12 @@ This page briefly documents ongoing development.
 1. thumbnail page does not scroll all the way to the bottom on iOS
 
 ## [[Helpful Technical Links]]
+
+1. Haskell memory leaks
+   1. https://cs.stanford.edu/~sumith/docs/report-spaceleaks.pdf
+   2. https://www.reddit.com/r/haskell/comments/izhq6r/blogpostannouncement_new_library_for/
+   3. https://iog.io/en/blog/posts/2020/09/24/being-lazy-without-getting-bloated/
+   4. https://stackoverflow.com/questions/61666819/haskell-how-to-detect-lazy-memory-leaks
+   5. https://stackoverflow.com/questions/18337833/haskell-how-to-get-rid-of-the-memory-leak
+   6. https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/strict.html
+   7. https://github.com/jaspervdj/profiteur
