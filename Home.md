@@ -21,6 +21,7 @@ This page briefly documents ongoing development.
 ## [[Helpful Technical Links]]
 
 1. Haskell memory leaks
+   1. https://cs-syd.eu/posts/2023-01-06-a-dancing-space-leak
    1. https://github.com/ndmitchell/spaceleak
    1. https://cs.stanford.edu/~sumith/docs/report-spaceleaks.pdf
    2. https://www.reddit.com/r/haskell/comments/izhq6r/blogpostannouncement_new_library_for/
