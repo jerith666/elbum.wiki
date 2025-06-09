@@ -17,6 +17,7 @@ This page briefly documents ongoing development.
 ## Known Issues
 
 1. thumbnail page does not scroll all the way to the bottom on iOS
+1. if album generation crashes midway through, it can leave empty image files, which fool future generator runs into not regenerating those images, and leave the resulting album with broken images
 
 ## [[Helpful Technical Links]]
 
